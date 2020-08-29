@@ -10,7 +10,7 @@
 </form>
 ```
 1. dropezone.js
-Dropzone.options.*아이템타입*Dropzone={}안에서 옵션을 설정한다
+- Dropzone.options.*아이템타입*Dropzone={}안에서 옵션을 설정한다
 ```js
 Dropzone.options.hdriDropzone = {
   autoProcessQueue: false,
